@@ -1,0 +1,9 @@
+.footer-container{
+    background-color: #008ECC;
+    color: #fff;
+    .second-row{
+        h3{
+            border-bottom: 1px solid #008ECC;
+        }
+    }
+}

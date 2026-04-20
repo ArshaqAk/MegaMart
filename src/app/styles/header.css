@@ -1,0 +1,25 @@
+.header-container{
+    .badge{
+        color: gray;
+        background-color: rgba(255, 192, 203, 0.19);
+        .icon{
+            color: #008ECC;
+        }
+    }
+
+    .main{
+        margin-top: 1rem;
+        h2{
+            font-size: 2rem;
+            font-weight: 500;
+        }
+        color:#008ECC;
+        input{
+            background-color: #F5F5F5;
+            color: black;
+            padding: 0.2rem 0.5rem;
+            border-radius: 10px;
+            width: 20rem;
+        }
+    }
+}

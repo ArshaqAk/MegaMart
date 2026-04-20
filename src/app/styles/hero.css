@@ -1,0 +1,16 @@
+.hero-container{
+    .category-div{
+        background-color: #F5F5F5;
+
+    }
+    .active{
+        background-color: #008ECC;
+        color: #fff;
+
+    }
+    .poster{
+        margin-top: 1rem;
+        color: #fff;
+        background-color:#1a284a;
+    }
+}
