@@ -27,13 +27,13 @@ const Footer = () => {
                 </div>
             </div>
 
-            {/* <div>
+            <div className="mt-5">
                 <h4>Download App</h4>
-                <div>
-                    <img src="" alt="" />
-                    <img src="" alt="" />
+                <div className="flex gap-1 mt-2">
+                    <img width={80} height={80} src="/assets/playstore (1).png" alt="" />
+                    <img width={80} height={80} src="/assets/appstore.png" alt="" />
                 </div>
-            </div> */}
+            </div>
         </div>
         {/* second section */}
         <div className="second-row">
